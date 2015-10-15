@@ -30,4 +30,7 @@ auditallow radio system_radio_prop:property_service set;
 # ctl interface
 allow radio ctl_rildaemon_prop:property_service set;
 
+allow radio persist_file:dir search;
+allow radio persist_file:file r_file_perms;
+
 allow radio radio_service:service_manager add;
