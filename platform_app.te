@@ -27,3 +27,7 @@ allow platform_app media_rw_data_file:file create_file_perms;
 # Write to /cache.
 allow platform_app cache_file:dir create_dir_perms;
 allow platform_app cache_file:file create_file_perms;
+
+# /persist -> board date lives there, so access is needed within SystemUI
+allow platform_app persist_file:dir r_dir_perms;
+allow platform_app persist_file:file r_file_perms;
